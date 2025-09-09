@@ -1,0 +1,113 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #c5deea;
+    color: #2a2a2a;
+}
+
+/* Header Styles */
+.Header {
+    background-color: #4CAF50;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 1.5em;
+    text-decoration: none;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 10px;
+}
+
+.nav-links li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Container Styles */
+.container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 80px;
+    background-color: rgb(140, 170, 198);
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    /* display: none; */
+    justify-content: center;  /* Centers content horizontally */
+    align-items: center;      /* Centers content vertically */
+    min-height: 73vh;        /* Sets the container height to 100% of the viewport */
+    text-align: center;       /* Centers text inside the container */
+    margin: 5px auto;
+}
+
+.welcome {
+    text-align: center  ; 
+    min-height: 73vh; 
+    margin: 20px auto;
+    margin: 5px auto;
+}
+
+/* Button Styles */
+button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+/* Input Styles */
+input[type="text"] {
+    padding: 10px;
+    margin-right: 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+input[type="password"]{
+    padding: 10px;
+    margin-right: 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;  
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .nav-links {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .container {
+        margin: 10px;
+        padding: 15px;
+    }
+}
+
+.current-weather-container {
+    text-align: center;
+    padding: 60px;
+    margin: 0 auto;
+  }
+
+  
